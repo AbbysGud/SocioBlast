@@ -1,0 +1,109 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fcfcfc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-container {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.form-section, .image-section {
+    width: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.logo {
+    width: 180px;
+    margin: 0 auto 10px;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+form label {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-eye {
+    border: none;
+    background-color: transparent;
+}
+
+form .btn {
+    margin-top: 10px;
+    width: 100%;
+    background-color: #16836F;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form .btn:hover {
+    background-color: #145E4F;
+}
+
+.login-prompt, .signup-prompt {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-prompt a, .signup-prompt a {
+    color: #16836F;
+    text-decoration: none;
+}
+
+.login-prompt a:hover, .signup-prompt a:hover {
+    text-decoration: underline;
+}
+
+.image-section img {
+    width: 100%;
+    height: auto;
+}

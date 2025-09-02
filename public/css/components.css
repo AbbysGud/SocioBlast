@@ -1,0 +1,104 @@
+/* public/css/sidebar.css */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    position: fixed;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-right: 2px solid #ddd;
+    z-index: 20;
+}
+
+.sidebar .logo {
+    max-width: 100%;
+    height: auto;
+}
+
+.sidebar .nav-custom {
+    background-color: #16836F !important;
+    color: white !important;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+    border-radius: var(--bs-nav-pills-border-radius);
+}
+
+.sidebar .nav-link.active {
+    background-color: rgba(117, 117, 117, 0.1)  !important;
+    color: black !important;
+    border-right: 8px solid #16836F;
+}
+
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    color: black;
+    padding: 20px 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(117, 117, 117, 0.1)  !important;
+    color: black !important;
+    border-right: 8px solid #16836F;
+}
+
+.sidebar .nav-link:focus {
+    background-color: rgba(117, 117, 117, 0.1)  !important;
+    color: black !important;
+    border-right: 8px solid #16836F;
+}
+
+.sidebar .nav-link img, .nav-custom img {
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+.sidebar .nav-item {
+    margin-bottom: 10px;
+}
+
+.navbar {
+    border-bottom: 2px solid #ddd;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.navbar .navbar-nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-left: auto;
+    height: 100px;
+    align-items: center;
+}
+
+.navbar .nav-item {
+    margin: 0 30px;
+}
+
+
+.navbar .nav-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar .dropdown-menu {
+    width: 200px;
+    right: 0;
+}
+
+.navbar .nav-item.dropdown .dropdown-menu {
+    position: absolute;
+}
